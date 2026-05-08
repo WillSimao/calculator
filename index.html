@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="calculator" aria-label="Calculadora">
+      <header class="calculator__header">
+        <output id="display" class="calculator__display" aria-live="polite" aria-atomic="true">
+          0
+        </output>
+      </header>
+
+      <div class="calculator__keys" role="group" aria-label="Teclas da calculadora">
+        <div class="calculator__row">
+          <button type="button" class="calculator__key" data-action="clear" aria-label="Limpar tudo">
+            AC
+          </button>
+          <button type="button" class="calculator__key" data-action="delete" aria-label="Apagar último dígito">
+            ⌫
+          </button>
+          <button type="button" class="calculator__key" data-action="percent" aria-label="Porcentagem">
+            %
+          </button>
+          <button type="button" class="calculator__key calculator__key--operator" data-operator="divide" aria-label="Dividir">
+            ÷
+          </button>
+        </div>
+
+        <div class="calculator__row">
+          <button type="button" class="calculator__key" data-digit="7">7</button>
+          <button type="button" class="calculator__key" data-digit="8">8</button>
+          <button type="button" class="calculator__key" data-digit="9">9</button>
+          <button type="button" class="calculator__key calculator__key--operator" data-operator="multiply" aria-label="Multiplicar">
+            ×
+          </button>
+        </div>
+
+        <div class="calculator__row">
+          <button type="button" class="calculator__key" data-digit="4">4</button>
+          <button type="button" class="calculator__key" data-digit="5">5</button>
+          <button type="button" class="calculator__key" data-digit="6">6</button>
+          <button type="button" class="calculator__key calculator__key--operator" data-operator="subtract" aria-label="Subtrair">
+            −
+          </button>
+        </div>
+
+        <div class="calculator__row">
+          <button type="button" class="calculator__key" data-digit="1">1</button>
+          <button type="button" class="calculator__key" data-digit="2">2</button>
+          <button type="button" class="calculator__key" data-digit="3">3</button>
+          <button type="button" class="calculator__key calculator__key--operator" data-operator="sum" aria-label="Somar">
+            +
+          </button>
+        </div>
+
+        <div class="calculator__row">
+          <button type="button" class="calculator__key calculator__key--wide" data-digit="0">
+            0
+          </button>
+          <button type="button" class="calculator__key" data-action="decimal" aria-label="Vírgula decimal">
+            ,
+          </button>
+          <button
+            type="button"
+            class="calculator__key calculator__key--equals"
+            data-action="equals"
+            aria-label="Resultado"
+          >
+            =
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <script src="js.js" defer></script>
+  </body>
+</html>
